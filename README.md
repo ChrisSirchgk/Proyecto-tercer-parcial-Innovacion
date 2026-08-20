@@ -5,7 +5,8 @@ Transforma el prototipo `StayRest.py` (segundo parcial) en un sitio web funciona
 
 ## Integrante
 - Jesús Manuel Balderas Lozano — Ingeniería en Sistemas Computacionales
-
+- Christopher Alejandro Aguilera Ramirez — Ingeniería en Sistemas Computacionales
+- Luz Maria Jimenez Hernandez — Licenciatura en Derecho
 ## Enlace publicado
 > Reemplaza esta línea con tu enlace de GitHub Pages una vez publicado, por ejemplo:
 > `https://<tu-usuario>.github.io/stayrest-web/`
